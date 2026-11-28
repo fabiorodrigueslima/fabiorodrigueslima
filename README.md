@@ -11,7 +11,7 @@
 [![Portfólio](https://img.shields.io/badge/Portfólio-fabiorodriguesdev.com.br-0b5cad?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fabiorodriguesdev.com.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/f%C3%A1bio-rodrigues-a89b543a4)
 [![Instagram](https://img.shields.io/badge/@fabioprogramacao-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/fabioprogramacao)
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fabiorodrigues.programasao@gmail.com)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contato.fabiorodriguesdev@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5561984882881)
 
 </div>
