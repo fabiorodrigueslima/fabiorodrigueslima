@@ -46,6 +46,7 @@
 | Projeto | O que é | Tecnologias | Link |
 |---|---|---|---|
 | ♻️ [**App Ecolimpo**](https://github.com/fabiorodrigueslima/app-ecolimpo) | App de coleta seletiva para condomínios, com painel e notificações | React · Supabase · Vercel | [🌐 Ver](https://app.cooperaecolimpo.com.br) |
+| ❤️ [**Destak do Bem**](https://github.com/fabiorodrigueslima/DestakdoBem) | Site de projeto social que empresta cadeiras de rodas no DF *(trabalho voluntário)* | React · TypeScript · Vercel | [🌐 Ver](https://destak-do-bem.vercel.app) |
 | 💎 [**Brinco de Princesa**](https://github.com/fabiorodrigueslima/Brincos-de-Princesa) | Loja virtual de biojoias com Mercado Pago e painel admin | React · Node.js · PostgreSQL | [🌐 Ver](https://www.brincosdeprincesa.com.br) |
 | 💬 [**Postfan**](https://github.com/fabiorodrigueslima/Nova-Plataforma) | Rede social de debates com mensagens, grupos e app Android | React · Node.js · Prisma | [🌐 Ver](https://postfan.com.br) |
 | 🌿 [**RustiCerrado**](https://github.com/fabiorodrigueslima/Rusticerrado) | Loja virtual com carrinho e Pix *(em desenvolvimento)* | React · Node.js · JWT | [🌐 Ver](https://rusticerrado.vercel.app) |
